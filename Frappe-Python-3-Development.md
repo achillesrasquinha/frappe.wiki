@@ -5,11 +5,7 @@
 * Create virtual environments.
 
 ```
-$ make mkvenv2 # Python 2 Testing
-```
-
-```
-$ make mkvenv3 # Python 3 Testing
+$ make venv PYTHON_ENVIRONMENT=[2|3] # Virtual Envs
 ```
 
 * 
